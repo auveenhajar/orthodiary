@@ -7,3 +7,7 @@ First launch: installation instructions → installed app → fictional consent 
 Home: routine check-in, flame directly below, consistency and recovery trend. Diary: full optional titled written reflections, separate recovery events. One-word entry removed. Previously saved v8 data remains local under the same storage key; previous words are not displayed and personal diary text is excluded from research JSON exports.
 
 Demo only: no approved consent, live REDCap, real push notifications or official PROMIS forms. Use fictional information only. Reset demo data in Profile to test onboarding again.
+
+
+## v8.2
+Consent leads to a welcome screen and then the one-time baseline; navigation is hidden until submission, individual skips remain available. A draft resumes on relaunch. Streak counts distinct submitted check-in dates, including optional off-schedule check-ins; missed scheduled days break the streak, unscheduled days do not. The home card displays a cold fire when no streak exists.
