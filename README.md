@@ -15,5 +15,5 @@ Consent leads to a welcome screen and then the one-time baseline; navigation is 
 ## v8.3
 Clearer flame instructions; recovery graphs use observed dots, straight connecting segments and green gradient fill, with breaks at missed scheduled assessments or missing submitted responses. Home shows the last 14 days; Progress displays only pain, physical function and sleep. Details opens Pain. Research storage and adaptive items are unchanged.
 
-## v8.4
+## v8.5
 Pain axis corrected; five navigation tabs, separate milestones, highlighted diary, profile stats, saved acknowledgment, developer tools. Prototype only; consent is not approved. Existing saved acknowledgments are displayed unchanged.
