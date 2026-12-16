@@ -1,1 +1,19 @@
-{"name":"OrthoDiary","short_name":"OrthoDiary","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f7f4","theme_color":"#28674e","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "OrthoDiary",
+  "short_name": "OrthoDiary",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f4",
+  "theme_color": "#28674e",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "description": "Fictional-data recovery diary prototype"
+}
