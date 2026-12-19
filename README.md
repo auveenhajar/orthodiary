@@ -8,6 +8,17 @@ Home: routine check-in, flame directly below, consistency and recovery trend. Di
 
 Demo only: no approved consent, live REDCap, real push notifications or official PROMIS forms. Use fictional information only. Reset demo data in Profile to test onboarding again.
 
+## Local development
+
+Run `python3 -m http.server 8000` from the repository root and open
+`http://localhost:8000/?demo=1`. Use `/welcome/` to check the installation screen.
+There is no build step.
+
+- `app.js` handles onboarding, check-ins, diary entries, and exports.
+- `questionnaires.js` contains the question catalog and recovery event labels.
+- `styles.css` contains the shared layout and page styles.
+- `sw.js` caches the files needed to open the app offline. Update its cache name
+  and asset list as needed when changing the files required at startup.
 
 ## v8.2
 Consent leads to a welcome screen and then the one-time baseline; navigation is hidden until submission, individual skips remain available. A draft resumes on relaunch. Streak counts distinct submitted check-in dates, including optional off-schedule check-ins; missed scheduled days break the streak, unscheduled days do not. The home card displays a cold fire when no streak exists.
